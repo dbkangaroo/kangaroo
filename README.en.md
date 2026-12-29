@@ -36,12 +36,12 @@ From year 2023, App version and its packages will be updated monthly.
 
 | Platform    | x86-64          | ARM64           | RISCV64         |      
 |-------------|-----------------|-----------------|-----------------|
-| Windows     | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=windows)                |                 |                 |
-| MacOS       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=macos)                |                 |                 |
-| Linux       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |                 |
-| iOS         |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=ios)                |                 |
-| Android     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=android)                |                 |
-| Harmony     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=harmony)                |                 |
+| Windows     | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=windows)                |                 |                 |
+| MacOS       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=macos)                |                 |                 |
+| Linux       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=linux)                |                 |                 |
+| iOS         |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=ios)                |                 |
+| Android     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=android)                |                 |
+| Harmony     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=harmony)                |                 |
 
 
 ## Support the Project
