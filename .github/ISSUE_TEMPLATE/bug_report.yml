@@ -16,7 +16,7 @@ body:
       label: Version of Kangaroo
       description: Which version of Kangaroo do you using?
       options:
-        - 26.0.0
+        - 27.0.0
         - 9.9.1
         - 9.8.1
         - 9.7.1
@@ -65,13 +65,14 @@ body:
         - Windows (x86-64)
         - Windows (aarch64)
         - macOS (aarch64)
-        - macOS (x86-64)
         - Linux (x86-64)
         - Linux (aarch64)
-        - Android (x86-64)
+        - Linux (riscv64)
         - Android (aarch64)
+        - Android (riscv64)
         - Harmony (x86-64)
         - Harmony (aarch64)
+        - Harmony (riscv64)
         - Others
     validations:
       required: true
