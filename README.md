@@ -39,9 +39,9 @@ From year 2023, App version and its packages will be updated monthly.
 | Windows     | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=windows)                |                 |                 |
 | MacOS       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=macos)                |                 |                 |
 | Linux       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |                 |
-| iOS         |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |
-| Android     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |
-| Harmony     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |
+| iOS         |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=ios)                |                 |
+| Android     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=android)                |                 |
+| Harmony     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=harmony)                |                 |
 
 
 ## Support the Project
