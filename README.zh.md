@@ -35,11 +35,14 @@ __其他语言版本:__ 中文 | [英文(English)](./README.en.md)
 ## 版本发布
 从 2023年开始，App 版本和发布包定期更新，计划一个月发布一个版本。
 
-| CPU 架构  | Windows         | MacOS           | Linux           | iOS             | Android         | Harmony         |
-|-----------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|
-| x86-64 | [v9.9.1.1008](https://www.datatable.online/zh/download/v9.9.1.1008.html?from=github&os=windows) | [v9.9.1.1008](https://www.datatable.online/zh/download/v9.9.1.1008.html?from=github&os=macos) | [v9.9.1.1008](https://www.datatable.online/zh/download/v9.9.1.1008.html?from=github&os=linux) | | 推进中 | |
-| ARM64 | | | | | | |
-| RISCV64 | | | | | | |
+| Platform    | x86-64          | ARM64           | RISCV64         |      
+|-------------|-----------------|-----------------|-----------------|
+| Windows     | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=windows)                |                 |                 |
+| MacOS       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=macos)                |                 |                 |
+| Linux       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |                 |
+| iOS         |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |
+| Android     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |
+| Harmony     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=gitcode&os=linux)                |                 |
 
 ## 支持和赞助项目
 如果您觉得袋鼠数据库工具有用且愿意支持它持续丰富功能，您可以通过如下方式支持和赞助项目，扫码即可通过 PayPal / 微信支持 / 支付宝完成付款。<br/>
