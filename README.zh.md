@@ -37,12 +37,12 @@ __其他语言版本:__ 中文 | [英文(English)](./README.en.md)
 
 | Platform    | x86-64          | ARM64           | RISCV64         |      
 |-------------|-----------------|-----------------|-----------------|
-| Windows     | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=windows)                |                 |                 |
-| MacOS       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=macos)                |                 |                 |
-| Linux       | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=linux)                |                 |                 |
-| iOS         |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=ios)                |                 |
-| Android     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=android)                |                 |
-| Harmony     |                 | [v27.0.0.101](https://www.datatable.online/zh/download/v27.0.0.101.html?from=github&os=harmony)                |                 |
+| Windows     | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=windows)                |                 |                 |
+| MacOS       | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=macos)                |                 |                 |
+| Linux       | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=linux)                |                 |                 |
+| iOS         |                 | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=ios)                |                 |
+| Android     |                 | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=android)                |                 |
+| Harmony     |                 | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=harmony)                |                 |
 
 ## 支持和赞助项目
 如果您觉得袋鼠数据库工具有用且愿意支持它持续丰富功能，您可以通过如下方式支持和赞助项目，扫码即可通过 PayPal / 微信支持 / 支付宝完成付款。<br/>
