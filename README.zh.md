@@ -38,7 +38,7 @@ __其他语言版本:__ 中文 | [英文(English)](./README.en.md)
 | Platform    | x86-64          | ARM64           | RISCV64         |      
 |-------------|-----------------|-----------------|-----------------|
 | Windows     | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=windows)                |                 |                 |
-| MacOS       | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=macos)                |                 |                 |
+| MacOS       |                 | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=macos)  |                 |
 | Linux       | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=linux)                |                 |                 |
 | iOS         |                 | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=ios)                |                 |
 | Android     |                 | [v27.0.0](https://www.datatable.online/zh/download/v27.0.0.html?from=github&os=android)                |                 |
